@@ -1,8 +1,8 @@
 {
-  "version": "1.1.13",
-  "url": "https://github.com/kaneki654/FBVenom/releases/download/v1.1.13/FBVenom.exe",
-  "sha256": "e950aca7fb59059d96bb0a9142209cb8618f6db26e3153655c103f70db7cc65c",
-  "notes": "Never stuck reopening one link again: links pasted together are split, a link that never opens is skipped for the rest of the run so the others keep commenting, no account comments twice, and MIUI's hidden 'Don't cover the earphone area' screen is closed",
-  "size": 68447987,
-  "published": "2026-11-24T05:25:21+00:00"
+  "version": "1.1.14",
+  "url": "https://github.com/kaneki654/FBVenom/releases/download/v1.1.14/FBVenom.exe",
+  "sha256": "270fb91369bb7fdf990ef1352ed88af3fd899c1e7a7e74a3fd3bdfe2824f950f",
+  "notes": "Updates always come from the newest release automatically - no update address to type or change in settings",
+  "size": 68523550,
+  "published": "2026-12-04T06:37:02+00:00"
 }
